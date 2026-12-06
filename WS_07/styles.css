@@ -3,7 +3,7 @@ body {
   font-family: system-ui, -apple-system, sans-serif;
 }
 
-.navbar {
+.navigation {
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -19,27 +19,27 @@ body {
   text-decoration: none;
 }
 
-.nav-links {
+.n-links {
   display: flex;
   align-items: center;
   gap: 1.5rem;
   list-style: none;
 }
 
-.nav-links a {
+.n-links a {
   color: white;
   text-decoration: none;
   font-size: 0.95rem;
   transition: color 0.2s ease;
 }
 
-.nav-links a:hover {
+.n-links a:hover {
   color: lightblue;
 }
 
 /* Responsive stacking for mobile screens */
 @media (max-width: 600px) {
-  .navbar {
+  .navigation {
     flex-direction: column;
     gap: 1rem;
   }
