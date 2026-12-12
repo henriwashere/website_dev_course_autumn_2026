@@ -40,7 +40,7 @@ max-width: 1100px;
   color: lightblue;
 }
 
-/* Responsive stacking for mobile screens */
+/* Responsive for mobile */
 @media (max-width: 600px) {
   .navigation {
     flex-direction: column;
